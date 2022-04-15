@@ -325,7 +325,7 @@ Returns the directory contains file.
 use Zuuda\FileInfo;
 
 $file = new FileInfo('./media/photo.jpg');
-echo $file->dirname();
+echo $file->parent();
 ```
 ***
 #### `FreeSpace`
