@@ -52,7 +52,7 @@ Namespace `zuuda` contains following classes.
 * [**`FileUploader`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BFileUploader%5D) - Handle the upload files.
 * [**`Flash`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BFlash%5D) - An utility allows make the flash message.
 * [**`Html`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BHtml%5D) - Handle the view's output.
-* [**`Model`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BModel%5D) - Handle the data-source.
+* [**`Model`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet-1%5BModel%5D) - Handle the data-source.
 * [**`Pop`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BPop%5D) - An utility make output with the script.
 * [**`Query`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BQuery%5D) - Handle the query data.
 * [**`Request`**](https://github.com/Bapquad/zuuda/wiki/API-Cheat-Sheet%5BRequest%5D) - Handle the request data.
