@@ -19,8 +19,10 @@ With this method of create project you should see the guide about directory stru
 ### Create project with create-project command
 For creating project with create-project command of the composer, let's type the following command into your terminal window.
 ```
-composer create-project --prefer-dist bapquad/zuuda-create-project blog dev-master
+composer create-project --prefer-dist bapquad/zuuda-create-project blog <version>
 ```
+You can replace `<version>` to the specular version, such as `1.0.x`
+
 With above command, it would created a source folder named blog, and inside this folder contains the folder structure of the project.
 
 Finally, waiting for the composer install the new project completely.
