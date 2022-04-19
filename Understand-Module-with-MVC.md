@@ -155,7 +155,7 @@ public function IndexRender()
 ```
 Before perform the render function in `View` class, the action render would triggered.
 
-### View
+### Block
 The block is the portable view which appears in multiple templates. The block can action like as component such as slideshows or ads banner, etc...
 #### Introduction
 The block hooked by templates, but before rendered by the templates, it had called and assigned by controllers.
