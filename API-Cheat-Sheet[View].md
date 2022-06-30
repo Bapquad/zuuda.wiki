@@ -1012,3 +1012,171 @@ class IndexView extends View
   }
 }
 ```
+***
+#### `HeaderLayout`
+[non-static] Setup header layout.
+
+**Parameter**
+* `$path:string` - The path of header layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->headerLayout("header.tpl");
+  }
+}
+```
+The *header.tpl* file must be in the *./templates/layout* directory.
+***
+#### `HeadLayout`
+[non-static] Setup header layout.
+
+**Parameter**
+* `$path:string` - The path of header layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->headLayout("header.tpl");
+  }
+}
+```
+The *header.tpl* file must be in the *./templates/layout* directory.
+***
+#### `HLayout`
+[non-static] Setup header layout.
+
+**Parameter**
+* `$path:string` - The path of header layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->hLayout("header.tpl");
+  }
+}
+```
+The *header.tpl* file must be in the *./templates/layout* directory.
+***
+#### `FooterLayout`
+[non-static] Setup the footer layout.
+
+**Parameter**
+* `$path:string` - The path of footer layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->footerLayout("footer.tpl");
+  }
+}
+```
+The *footer.tpl* file must be in the *./templates/layout* directory.
+***
+#### `FootLayout`
+[non-static] Setup the footer layout.
+
+**Parameter**
+* `$path:string` - The path of footer layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->footLayout("footer.tpl");
+  }
+}
+```
+The *footer.tpl* file must be in the *./templates/layout* directory.
+***
+#### `FLayout`
+[non-static] Setup the footer layout.
+
+**Parameter**
+* `$path:string` - The path of footer layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender() 
+  {
+    $this->fLayout("footer.tpl");
+  }
+}
+```
+The *footer.tpl* file must be in the *./templates/layout* directory.
+***
+#### `MainLayout`
+[non-static] Setup main layout.
+
+**Parameter**
+* `$path:string` - The path of main layout. Required.
+
+**Return**
+
+Returns the `View` instance.
+
+**Example**
+```php
+use Zuuda\View;
+
+class IndexView extends View
+{
+  function IndexRender()
+  {
+    $this->mainLayout("main.tpl");
+  }
+}
+```
+The *main.tpl* file must be in the *./templates/layout* directory.
