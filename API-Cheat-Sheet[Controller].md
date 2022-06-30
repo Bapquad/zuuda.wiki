@@ -569,3 +569,31 @@ class ExampleController extends Controller
   }
 }
 ```
+***
+#### `Renderer`
+[non-static] Get the renderer of Router.
+
+**Parameter**
+* Has no parameter.
+
+**Notes**
+
+*This method call only with Response object of route.*
+
+**Return**
+
+Returns the `RouteView` instance.
+
+**Example**
+
+In a route file.
+```php
+$route::get("/path", function($request, $response) 
+{
+  ...
+
+  $response->renderer()
+    ->flayout("win.footer.tpl")
+    ->render("content.tpl");
+});
+```
